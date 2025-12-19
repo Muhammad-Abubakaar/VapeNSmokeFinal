@@ -1,0 +1,21 @@
+[
+  {
+    "_id": "6944d749fa5367541bbd70a9",
+    "items": [
+      {
+        "menuItemId": "69446c69e4481ed5fd778452",
+        "name": "Vaporesso XROS Series Pods (Pack of 4)",
+        "quantity": 1,
+        "price": 3200,
+        "image": "https://tse2.mm.bing.net/th?q=Vaporesso+XROS+Replacement+Pods+pack",
+        "_id": "6944d749fa5367541bbd70aa"
+      }
+    ],
+    "totalAmount": 3200,
+    "status": "pending",
+    "createdAt": "2025-12-19T04:40:41.133Z",
+    "updatedAt": "2025-12-19T04:40:41.136Z",
+    "orderNumber": "ORD-1766119241134-844",
+    "__v": 0
+  }
+]
